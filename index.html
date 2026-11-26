@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carrick Street Tyres | Ravenshoe QLD</title>
+
+<meta name="description" content="Carrick Street Tyres in Ravenshoe, Queensland. Tyres, fitting, puncture repairs, wheel services and automotive support.">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f5f3;
+    color:#222;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1180px;
+    margin:auto;
+}
+
+/* =========================
+   POPUP
+========================= */
+
+.popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.88);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    z-index:9999;
+}
+
+.popup-box{
+    width:100%;
+    max-width:530px;
+    background:#fff;
+    padding:40px 30px;
+    text-align:center;
+    border-radius:12px;
+    border-top:6px solid #e21b23;
+    box-shadow:0 20px 70px rgba(0,0,0,.6);
+}
+
+.popup-label{
+    display:inline-block;
+    background:#e21b23;
+    color:#fff;
+    padding:7px 15px;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:1.5px;
+    margin-bottom:18px;
+}
+
+.popup-box h2{
+    font-size:31px;
+    margin-bottom:14px;
+}
+
+.popup-box p{
+    color:#666;
+    margin-bottom:10px;
+}
+
+.popup-tech{
+    background:#f4f4f1;
+    padding:18px;
+    margin:22px 0;
+    border-radius:8px;
+    color:#666;
+}
+
+.popup-tech strong{
+    display:block;
+    color:#222;
+    margin-bottom:7px;
+}
+
+.popup-tech a{
+    color:#d71920;
+    font-weight:bold;
+}
+
+.popup-box button{
+    border:0;
+    background:#e21b23;
+    color:white;
+    padding:13px 28px;
+    border-radius:5px;
+    font-weight:900;
+    cursor:pointer;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#101010;
+    color:#fff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:4px solid #e21b23;
+}
+
+.nav{
+    min-height:78px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    border:5px solid #e21b23;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:900;
+    color:#fff;
+    font-size:12px;
+}
+
+.logo-text strong{
+    display:block;
+    font-size:19px;
+    text-transform:uppercase;
+}
+
+.logo-text span{
+    font-size:9px;
+    letter-spacing:2px;
+    color:#e21b23;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:24px;
+}
+
+nav a{
+    font-size:13px;
+    color:#ccc;
+}
+
+nav a:hover{
+    color:#fff;
+}
+
+.nav-call{
+    background:#e21b23;
+    color:#fff!important;
+    padding:11px 18px;
+    border-radius:4px;
+    font-weight:900;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    color:#fff;
+
+    background:
+        linear-gradient(90deg,
+        rgba(8,8,8,.96),
+        rgba(8,8,8,.75),
+        rgba(8,8,8,.25)),
+
+        url("https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+}
+
+.hero-content{
+    max-width:750px;
+}
+
+.hero-tag{
+    display:inline-block;
+    background:#e21b23;
+    padding:8px 14px;
+    font-size:11px;
+    letter-spacing:2px;
+    font-weight:900;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:clamp(48px,7vw,78px);
+    line-height:.95;
+    text-transform:uppercase;
+    margin-bottom:22px;
+}
+
+.hero h1 span{
+    color:#e21b23;
+}
+
+.hero p{
+    max-width:620px;
+    color:#ddd;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 23px;
+    border-radius:4px;
+    font-weight:900;
+    font-size:14px;
+}
+
+.btn-red{
+    background:#e21b23;
+    color:#fff;
+}
+
+.btn-outline{
+    border:1px solid #aaa;
+    color:#fff;
+}
+
+.btn-outline:hover{
+    border-color:#e21b23;
+}
+
+/* =========================
+   INFO BAR
+========================= */
+
+.info-bar{
+    background:#e21b23;
+    color:#fff;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.info{
+    text-align:center;
+    padding:20px 12px;
+    border-right:1px solid rgba(255,255,255,.25);
+}
+
+.info:last-child{
+    border:0;
+}
+
+.info strong{
+    display:block;
+    font-size:15px;
+}
+
+.info span{
+    font-size:11px;
+    opacity:.9;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    padding:90px 0;
+}
+
+.dark{
+    background:#151515;
+    color:#fff;
+}
+
+.section-heading{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.section-heading small{
+    color:#e21b23;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.section-heading h2{
+    font-size:42px;
+    text-transform:uppercase;
+    margin:8px 0 12px;
+}
+
+.section-heading p{
+    color:#777;
+}
+
+.dark .section-heading p{
+    color:#aaa;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+    align-items:center;
+}
+
+.about-image{
+    min-height:460px;
+    border-radius:8px;
+
+    background:
+        linear-gradient(rgba(0,0,0,.08),rgba(0,0,0,.08)),
+        url("https://images.unsplash.com/photo-1600706432502-77a0e2e327e8?auto=format&fit=crop&w=1000&q=85")
+        center/cover;
+}
+
+.about-text small{
+    color:#e21b23;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.about-text h2{
+    font-size:42px;
+    line-height:1.1;
+    text-transform:uppercase;
+    margin:10px 0 20px;
+}
+
+.about-text p{
+    color:#666;
+    margin-bottom:17px;
+}
+
+.about-points{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:25px;
+}
+
+.point{
+    background:#f0f0ed;
+    padding:16px;
+    border-left:4px solid #e21b23;
+}
+
+.point strong{
+    display:block;
+}
+
+/* =========================
+   SERVICES
+========================= */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.service{
+    background:#fff;
+    padding:30px;
+    border-radius:8px;
+    border:1px solid #e4e4e1;
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+    transition:.2s;
+}
+
+.service:hover{
+    transform:translateY(-5px);
+    border-color:#e21b23;
+}
+
+.service-icon{
+    font-size:38px;
+    margin-bottom:14px;
+}
+
+.service h3{
+    text-transform:uppercase;
+    font-size:19px;
+    margin-bottom:8px;
+}
+
+.service p{
+    color:#777;
+    font-size:14px;
+}
+
+/* =========================
+   TYRE CTA
+========================= */
+
+.tyre-cta{
+    background:
+        linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.68)),
+        url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+    color:#fff;
+}
+
+.tyre-cta-content{
+    max-width:800px;
+}
+
+.tyre-cta small{
+    color:#e21b23;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.tyre-cta h2{
+    font-size:48px;
+    text-transform:uppercase;
+    line-height:1;
+    margin:10px 0 18px;
+}
+
+.tyre-cta p{
+    color:#ccc;
+    margin-bottom:25px;
+}
+
+/* =========================
+   TYRE SERVICES
+========================= */
+
+.tyre-services{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.tyre-card{
+    background:#1c1c1c;
+    color:#fff;
+    padding:27px 20px;
+    text-align:center;
+    border-top:3px solid #e21b23;
+}
+
+.tyre-card strong{
+    display:block;
+    margin-bottom:7px;
+}
+
+.tyre-card span{
+    color:#999;
+    font-size:13px;
+}
+
+/* =========================
+   TECHNIZEN SALES
+========================= */
+
+.website-offer{
+    background:#f8efd9;
+    color:#222;
+    border-top:5px solid #d4a445;
+    border-bottom:5px solid #d4a445;
+    position:relative;
+    overflow:hidden;
+}
+
+.ribbon{
+    position:absolute;
+    right:-48px;
+    top:28px;
+    transform:rotate(40deg);
+    background:#111;
+    color:#fff;
+    padding:9px 55px;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.offer-grid{
+    display:grid;
+    grid-template-columns:1.4fr .8fr;
+    gap:45px;
+    align-items:center;
+}
+
+.offer-text small{
+    color:#a66f0c;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.offer-text h2{
+    font-size:42px;
+    line-height:1.12;
+    text-transform:uppercase;
+    margin:10px 0 15px;
+}
+
+.offer-text p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.benefit{
+    background:rgba(255,255,255,.8);
+    padding:13px;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:800;
+}
+
+.price-card{
+    background:#fff;
+    padding:38px 30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 15px 45px rgba(0,0,0,.12);
+}
+
+.price-card h3{
+    font-size:23px;
+}
+
+.price{
+    font-size:52px;
+    font-weight:900;
+    color:#b2760d;
+}
+
+.price small{
+    color:#777;
+}
+
+.renew{
+    display:inline-block;
+    background:#111;
+    color:#fff;
+    padding:8px 14px;
+    font-size:12px;
+    font-weight:900;
+    margin:12px 0 20px;
+}
+
+/* =========================
+   LOVE THIS WEBSITE
+========================= */
+
+.love{
+    background:#fff;
+}
+
+.love-box{
+    background:#f2ede2;
+    border:2px solid #d7bf8b;
+    border-radius:14px;
+    padding:50px;
+    text-align:center;
+}
+
+.love-box small{
+    color:#a36d0c;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.love-box h2{
+    font-size:40px;
+    text-transform:uppercase;
+    margin:8px 0;
+}
+
+.love-box p{
+    max-width:720px;
+    margin:15px auto;
+    color:#666;
+}
+
+.domain{
+    display:inline-block;
+    background:#fff;
+    border:1px solid #d7cfbc;
+    padding:10px 18px;
+    font-weight:900;
+    color:#9d6b0c;
+    margin:8px 0 18px;
+}
+
+/* =========================
+   WHY US
+========================= */
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.why{
+    background:#202020;
+    padding:28px 16px;
+    text-align:center;
+}
+
+.why-icon{
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.why strong{
+    display:block;
+}
+
+.why span{
+    color:#999;
+    font-size:13px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.map iframe{
+    width:100%;
+    height:100%;
+    min-height:450px;
+    border:0;
+}
+
+.contact-card{
+    background:#171717;
+    color:#fff;
+    padding:40px;
+    border-top:4px solid #e21b23;
+}
+
+.contact-card h2{
+    font-size:38px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.contact-item{
+    margin:18px 0;
+}
+
+.contact-item small{
+    display:block;
+    color:#e21b23;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:1.5px;
+}
+
+.contact-item a{
+    color:#fff;
+}
+
+.contact-form{
+    margin-top:25px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    background:#0e0e0e;
+    color:#fff;
+    border:1px solid #333;
+    padding:13px;
+    margin-bottom:10px;
+    font-family:inherit;
+}
+
+.contact-form textarea{
+    min-height:110px;
+}
+
+.contact-form button{
+    width:100%;
+    border:0;
+    padding:14px;
+    background:#e21b23;
+    color:#fff;
+    font-weight:900;
+    cursor:pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#090909;
+    color:#fff;
+    padding-top:55px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:45px;
+}
+
+.footer-brand h2{
+    text-transform:uppercase;
+    margin-bottom:10px;
+}
+
+.footer-brand p{
+    color:#777;
+}
+
+.footer-col h3{
+    color:#e21b23;
+    margin-bottom:15px;
+}
+
+.footer-col a{
+    display:block;
+    color:#888;
+    margin:8px 0;
+    font-size:14px;
+}
+
+.footer-col a:hover{
+    color:#fff;
+}
+
+.footer-bottom{
+    border-top:1px solid #222;
+    text-align:center;
+    padding:25px 15px;
+    color:#777;
+    font-size:13px;
+}
+
+.footer-bottom a{
+    color:#e21b23;
+    font-weight:bold;
+}
+
+/* =========================
+   TECHNIZEN FLOAT
+========================= */
+
+.tech-float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#111;
+    color:#fff;
+    border:2px solid #e21b23;
+    padding:12px 18px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:900;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+    z-index:900;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    nav{
+        display:none;
+    }
+
+    .about-grid,
+    .offer-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .services{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .tyre-services{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .why-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .benefits{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero{
+        min-height:590px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .services,
+    .tyre-services,
+    .why-grid,
+    .benefits,
+    .about-points{
+        grid-template-columns:1fr;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-heading h2,
+    .about-text h2,
+    .offer-text h2{
+        font-size:32px;
+    }
+
+    .tyre-cta h2{
+        font-size:36px;
+    }
+
+    .love-box{
+        padding:35px 20px;
+    }
+
+    .love-box h2{
+        font-size:31px;
+    }
+
+    .ribbon{
+        display:none;
+    }
+
+    .tech-float{
+        right:12px;
+        bottom:12px;
+        font-size:12px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     SAMPLE POPUP
+========================= -->
+
+<div class="popup" id="samplePopup">
+
+    <div class="popup-box">
+
+        <div class="popup-label">
+            SAMPLE WEBSITE CONCEPT
+        </div>
+
+        <h2>
+            This Website Is A Sample
+        </h2>
+
+        <p>
+            This website has been created as a sample concept
+            for <strong>Carrick Street Tyres</strong>.
+        </p>
+
+        <p>
+            It demonstrates how a professional tyre and
+            automotive service website could look online.
+        </p>
+
+        <div class="popup-tech">
+
+            <strong>
+                Website Concept by Technizen Solutions
+            </strong>
+
+            All rights reserved to Technizen Solutions.
+
+            <br><br>
+
+            <a
+                href="https://technizen.com.au/"
+                target="_blank">
+
+                technizen.com.au
+
+            </a>
+
+            <br>
+
+            WhatsApp:
+            <a
+                href="https://wa.me/61342361236"
+                target="_blank">
+
+                +61 3 4236 1236
+
+            </a>
+
+        </div>
+
+        <button onclick="closePopup()">
+            VIEW WEBSITE
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <div class="container nav">
+
+        <a href="#" class="logo">
+
+            <div class="logo-icon">
+                CST
+            </div>
+
+            <div class="logo-text">
+
+                <strong>
+                    Carrick Street Tyres
+                </strong>
+
+                <span>
+                    RAVENSHOE · QUEENSLAND
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <nav>
+
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#why">Why Us</a>
+            <a href="#contact">Contact</a>
+
+            <a
+                href="tel:+61740845559"
+                class="nav-call">
+
+                CALL NOW
+
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                TYRES · FITTING · AUTOMOTIVE SUPPORT
+            </div>
+
+            <h1>
+                Keep Your<br>
+                <span>Wheels</span><br>
+                Moving.
+            </h1>
+
+            <p>
+                Professional tyre services for drivers
+                in Ravenshoe and surrounding areas.
+                From new tyres and fitting to puncture
+                repairs and wheel services.
+            </p>
+
+            <div class="buttons">
+
+                <a
+                    href="tel:+61740845559"
+                    class="btn btn-red">
+
+                    📞 CALL +61 7 4084 5559
+
+                </a>
+
+                <a
+                    href="#services"
+                    class="btn btn-outline">
+
+                    VIEW SERVICES
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     INFO BAR
+========================= -->
+
+<div class="info-bar">
+
+    <div class="container info-grid">
+
+        <div class="info">
+            <strong>🛞 TYRE SERVICES</strong>
+            <span>Tyres & fitting</span>
+        </div>
+
+        <div class="info">
+            <strong>🔧 WHEEL SERVICES</strong>
+            <span>Keep your vehicle rolling</span>
+        </div>
+
+        <div class="info">
+            <strong>📍 RAVENSHOE</strong>
+            <span>17 Carrick Street</span>
+        </div>
+
+        <div class="info">
+            <strong>📞 CALL US</strong>
+            <span>07 4084 5559</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+
+        <div class="about-text">
+
+            <small>
+                ABOUT CARRICK STREET TYRES
+            </small>
+
+            <h2>
+                The Right Tyres Make A Difference.
+            </h2>
+
+            <p>
+                Your tyres are one of the most important
+                parts of your vehicle. The right tyres,
+                correct fitting and regular checks can help
+                keep you safer and more confident on the road.
+            </p>
+
+            <p>
+                Carrick Street Tyres is located on Carrick
+                Street in Ravenshoe, providing a convenient
+                local option for drivers looking after their
+                vehicles.
+            </p>
+
+            <div class="about-points">
+
+                <div class="point">
+                    <strong>Local Business</strong>
+                    Based in Ravenshoe.
+                </div>
+
+                <div class="point">
+                    <strong>Tyre Support</strong>
+                    Services for everyday motorists.
+                </div>
+
+                <div class="point">
+                    <strong>Convenient Location</strong>
+                    Easy to find in town.
+                </div>
+
+                <div class="point">
+                    <strong>Professional Service</strong>
+                    Focus on your vehicle's needs.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SERVICES
+========================= -->
+
+<section class="dark" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>
+                Our Services
+            </small>
+
+            <h2>
+                Tyre & Wheel Solutions
+            </h2>
+
+            <p>
+                Services designed to keep your vehicle
+                safe, reliable and ready for the road.
+            </p>
+
+        </div>
+
+
+        <div class="services">
+
+            <div class="service">
+
+                <div class="service-icon">
+                    🛞
+                </div>
+
+                <h3>
+                    New Tyres
+                </h3>
+
+                <p>
+                    Find suitable replacement tyres for
+                    your vehicle and driving requirements.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">
+                    🔧
+                </div>
+
+                <h3>
+                    Tyre Fitting
+                </h3>
+
+                <p>
+                    Professional fitting to help get
+                    your new tyres ready for the road.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">
+                    🩹
+                </div>
+
+                <h3>
+                    Puncture Repairs
+                </h3>
+
+                <p>
+                    Assistance with punctures and
+                    tyre-related problems.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">
+                    ⚙️
+                </div>
+
+                <h3>
+                    Wheel Services
+                </h3>
+
+                <p>
+                    Wheel-related services to help
+                    maintain your vehicle.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">
+                    🚗
+                </div>
+
+                <h3>
+                    Vehicle Checks
+                </h3>
+
+                <p>
+                    Discuss tyre condition and vehicle
+                    requirements with the team.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">
+                    📍
+                </div>
+
+                <h3>
+                    Local Service
+                </h3>
+
+                <p>
+                    Convenient tyre support for
+                    Ravenshoe motorists.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TYRE CTA
+========================= -->
+
+<section class="tyre-cta">
+
+    <div class="container">
+
+        <div class="tyre-cta-content">
+
+            <small>
+                NEED NEW TYRES?
+            </small>
+
+            <h2>
+                Don't Wait Until The Tread Is Gone.
+            </h2>
+
+            <p>
+                If your tyres are worn, damaged or you're
+                unsure whether they need replacing, contact
+                Carrick Street Tyres to discuss your vehicle.
+            </p>
+
+            <a
+                href="tel:+61740845559"
+                class="btn btn-red">
+
+                📞 CALL NOW
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TYRE SERVICE HIGHLIGHTS
+========================= -->
+
+<section class="dark">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>
+                Vehicle Care
+            </small>
+
+            <h2>
+                Look After Your Tyres
+            </h2>
+
+            <p>
+                Proper tyre maintenance can make a real
+                difference to your driving experience.
+            </p>
+
+        </div>
+
+
+        <div class="tyre-services">
+
+            <div class="tyre-card">
+                <strong>🛞 Tyre Condition</strong>
+                <span>Check for visible wear and damage.</span>
+            </div>
+
+            <div class="tyre-card">
+                <strong>📏 Tread</strong>
+                <span>Monitor tread depth regularly.</span>
+            </div>
+
+            <div class="tyre-card">
+                <strong>💨 Pressure</strong>
+                <span>Maintain correct tyre pressure.</span>
+            </div>
+
+            <div class="tyre-card">
+                <strong>🔧 Fitting</strong>
+                <span>Use professional fitting services.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TECHNIZEN WEBSITE OFFER
+========================= -->
+
+<section class="website-offer">
+
+    <div class="ribbon">
+        SPECIAL WEBSITE OFFER
+    </div>
+
+    <div class="container offer-grid">
+
+        <div class="offer-text">
+
+            <small>
+                MAKE YOUR BUSINESS EASIER TO FIND
+            </small>
+
+            <h2>
+                Put Your Tyre Business On The Map.
+            </h2>
+
+            <p>
+                A professional website gives customers one
+                simple place to discover your services, see
+                your location, call your business and send
+                enquiries — 24 hours a day.
+            </p>
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    🌐 Custom Domain
+                </div>
+
+                <div class="benefit">
+                    🛡️ Brand Protection
+                </div>
+
+                <div class="benefit">
+                    ⏰ 24/7 Availability
+                </div>
+
+                <div class="benefit">
+                    📞 Easy Calls
+                </div>
+
+                <div class="benefit">
+                    🔎 Organic Traffic
+                </div>
+
+                <div class="benefit">
+                    📣 Brand Awareness
+                </div>
+
+                <div class="benefit">
+                    ⭐ Credibility
+                </div>
+
+                <div class="benefit">
+                    📱 Mobile Friendly
+                </div>
+
+                <div class="benefit">
+                    📩 More Enquiries
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                GET YOUR WEBSITE
+            </h3>
+
+            <div class="price">
+                A$299
+            </div>
+
+            <small>
+                single-page site · first year
+            </small>
+
+            <br>
+
+            <div class="renew">
+                RENEWAL 60% OFF
+            </div>
+
+            <p>
+                A professional website designed
+                around your business.
+            </p>
+
+            <br>
+
+            <a
+                href="https://technizen.com.au/promo"
+                target="_blank"
+                class="btn btn-red">
+
+                ORDER THIS WEBSITE →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LOVE THIS WEBSITE
+========================= -->
+
+<section class="love">
+
+    <div class="container">
+
+        <div class="love-box">
+
+            <small>
+                WEBSITE FOR YOUR BUSINESS
+            </small>
+
+            <h2>
+                LOVE THIS WEBSITE?
+            </h2>
+
+            <p>
+                We can build a similar website for your tyre
+                shop — or create something completely
+                different and even better.
+            </p>
+
+            <div class="domain">
+                yourbusiness.com.au
+            </div>
+
+            <p>
+                Build your own online identity with a custom
+                domain, professional design and a website
+                that works for your business 24/7.
+            </p>
+
+            <a
+                href="https://technizen.com.au/promo"
+                target="_blank"
+                class="btn btn-red">
+
+                CONTACT TECHNIZEN →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     WHY US
+========================= -->
+
+<section id="why" class="dark">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>
+                Why A Website Matters
+            </small>
+
+            <h2>
+                Be The Business Customers Find First
+            </h2>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why">
+                <div class="why-icon">📱</div>
+                <strong>Mobile Friendly</strong>
+                <span>Customers can find you from their phone.</span>
+            </div>
+
+            <div class="why">
+                <div class="why-icon">📞</div>
+                <strong>Easy To Call</strong>
+                <span>Put your phone number front and centre.</span>
+            </div>
+
+            <div class="why">
+                <div class="why-icon">🔎</div>
+                <strong>Search Visibility</strong>
+                <span>Help people discover your business online.</span>
+            </div>
+
+            <div class="why">
+                <div class="why-icon">⭐</div>
+                <strong>Professional Image</strong>
+                <span>Build trust before customers call.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps?q=Carrick+Street+Tyres,+17+Carrick+St,+Ravenshoe+QLD+4888,+Australia&output=embed"
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <h2>
+                Get In Touch
+            </h2>
+
+            <p>
+                Need tyres or want to discuss your vehicle?
+                Contact Carrick Street Tyres.
+            </p>
+
+
+            <div class="contact-item">
+
+                <small>
+                    Phone
+                </small>
+
+                <a href="tel:+61740845559">
+                    +61 7 4084 5559
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <small>
+                    Email
+                </small>
+
+                <a href="mailto:office@kidners.com.au">
+                    office@kidners.com.au
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <small>
+                    Address
+                </small>
+
+                17 Carrick St,<br>
+                Ravenshoe QLD 4888,<br>
+                Australia
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <small>
+                    Website
+                </small>
+
+                <a
+                    href="https://www.technizen.com.au/"
+                    target="_blank">
+
+                    kidners.com.au
+
+                </a>
+
+            </div>
+
+
+            <form
+                class="contact-form"
+                onsubmit="sendTechnizenWhatsApp(event)">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="text"
+                    id="phone"
+                    placeholder="Your Phone">
+
+                <textarea
+                    id="message"
+                    placeholder="What do you need help with?"
+                    required></textarea>
+
+                <button type="submit">
+                    SEND WEBSITE ENQUIRY
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <h2>
+                Carrick Street Tyres
+            </h2>
+
+            <p>
+                Tyre shop website sample concept for
+                Ravenshoe, Queensland.
+            </p>
+
+        </div>
+
+
+        <div class="footer-col">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#why">Why Us</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <div class="footer-col">
+
+            <h3>
+                Contact
+            </h3>
+
+            <a href="tel:+61740845559">
+                +61 7 4084 5559
+            </a>
+
+            <a href="mailto:office@kidners.com.au">
+                office@kidners.com.au
+            </a>
+
+            <a href="#contact">
+                17 Carrick St, Ravenshoe QLD
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        This sample website was developed by
+        <a href="https://technizen.in/">
+            Technizen Solutions
+        </a>.
+
+        <br><br>
+
+        Want a website like this for your business?
+        Contact Technizen Solutions.
+
+        <br><br>
+
+        © 2026 Technizen Solutions · Sample Website Concept
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     TECHNIZEN FLOATING BUTTON
+========================= -->
+
+<a
+    href="https://wa.me/61342361236"
+    target="_blank"
+    class="tech-float">
+
+    💬 Contact Technizen
+
+</a>
+
+
+<script>
+
+/* =========================
+   POPUP
+========================= */
+
+function closePopup(){
+
+    document.getElementById("samplePopup").style.display = "none";
+
+}
+
+
+/* =========================
+   TECHNIZEN WHATSAPP FORM
+========================= */
+
+function sendTechnizenWhatsApp(event){
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("name").value;
+
+    const phone =
+        document.getElementById("phone").value;
+
+    const message =
+        document.getElementById("message").value;
+
+    const text =
+        "Hello Technizen Solutions,%0A%0A" +
+        "I am interested in the Carrick Street Tyres sample website.%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0A" +
+        "Message: " + encodeURIComponent(message);
+
+    window.open(
+        "https://wa.me/61342361236?text=" + text,
+        "_blank"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
